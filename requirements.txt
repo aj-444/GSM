@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+xgboost==2.0.3
+optuna
+torch
+shap
+matplotlib
+seaborn
+scipy
